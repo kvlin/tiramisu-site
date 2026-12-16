@@ -4,6 +4,7 @@ import { ShoppingBag, Menu, X } from "lucide-react";
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { GarlandStrip, HollySprig } from "@/components/ChristmasDecor";
 
 const Header = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -31,6 +32,7 @@ const Header = () => {
                             className="h-12 w-auto object-contain"
                             priority
                         />
+                        <HollySprig className="h-7 w-auto -ml-1 -rotate-6" />
                     </a>
                     {/* Desktop Nav */}
                     <ul className="hidden md:flex items-center gap-10 text-base font-semibold text-[#6B4F3A]">
@@ -133,6 +135,7 @@ const Header = () => {
                     </ul>
                 </div>
             </div>
+            <GarlandStrip className="absolute bottom-0 left-0" />
         </header>
     );
 };
