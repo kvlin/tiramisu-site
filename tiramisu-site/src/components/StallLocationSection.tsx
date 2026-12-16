@@ -17,8 +17,8 @@ const stallLocations = [
         color: "text-green-700 bg-green-100",
     },
     {
-        day: "Last Friday of Each Month - Please check council updates for confirmed times.",
-        name: "Hurstville Monthly Market",
+        day: "Sunday 20 December — Christmas Market",
+        name: "Hurstville Night Markets",
         time: "3:00 pm to 9:00 pm",
         link: "https://www.instagram.com/grcouncil/",
         color: "text-blue-700 bg-blue-100",
