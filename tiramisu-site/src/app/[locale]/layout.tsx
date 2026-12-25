@@ -63,9 +63,9 @@ export async function generateMetadata({
     },
 
     icons: {
-      icon: "/logo.png",
-      shortcut: "/logo.png",
-      apple: "/logo.png",
+      icon: "/images/logo.png",
+      shortcut: "/images/logo.png",
+      apple: "/images/logo.png",
     },
 
     title:
