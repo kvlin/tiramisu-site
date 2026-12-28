@@ -1,8 +1,6 @@
 import ScrollButton from "@/components/ScrollButton";
 import Image from "next/image";
 import Link from "next/link";
-import { Bell } from "lucide-react";
-import { HollySprig } from "@/components/ChristmasDecor";
 
 export default function Hero() {
     const scrollToSection = (id: string) => {
@@ -30,12 +28,6 @@ export default function Hero() {
 
                     <div className="max-w-xl mt-64 pb-12 sm:pb-0">
 
-                        {/* Christmas badge */}
-                        <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-[#14532D] px-4 py-1.5 text-sm font-semibold text-[#FFF4DE] shadow-md">
-                            <Bell className="h-4 w-4 text-[#E9C46A]" fill="currentColor" />
-                            Merry Christmas
-                            <HollySprig className="h-5 w-auto" />
-                        </div>
 
                         {/* Heading */}
                         <h1 className="font-display text-4xl md:text-5xl lg:text-7xl font-semibold leading-tight mb-6">

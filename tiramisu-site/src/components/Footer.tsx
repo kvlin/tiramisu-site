@@ -1,5 +1,4 @@
-import { Bell, Instagram } from "lucide-react";
-import { HollySprig } from "@/components/ChristmasDecor";
+import { Instagram } from "lucide-react";
 
 export default function Footer() {
     return (
@@ -7,18 +6,10 @@ export default function Footer() {
             <div className="mx-auto max-w-6xl px-8 text-center">
 
                 {/* Brand */}
-                <h3 className="font-display text-2xl font-semibold mb-4">
+                <h3 className="font-display text-2xl font-semibold mb-8">
                     Little Misu
                 </h3>
 
-                {/* Christmas greeting */}
-                <div className="mb-8 flex items-center justify-center gap-3 text-[#E9C46A]">
-                    <HollySprig className="h-7 w-auto" />
-                    <span className="font-display text-lg font-medium">
-                        Merry Christmas
-                    </span>
-                    <Bell className="h-5 w-5" fill="currentColor" />
-                </div>
 
                 {/* Social Icons */}
                 <div className="flex justify-center gap-8 mb-10">
